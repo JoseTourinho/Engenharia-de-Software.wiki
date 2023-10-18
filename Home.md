@@ -81,3 +81,60 @@ Os atendentes tem acesso a criação, edição e exclusão de cadastros no siste
 
 ## 2.2 Requisitos funcionais <br>
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
+![sistema](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/49eebf9f-4af0-47dd-96bd-54dc2489e333) <br>
+@startuml <br>
+title Sistema de Biblioteca <br> 
+top to bottom direction <br>
+skinparam { <br>
+  style strictuml <br>
+  packageStyle rect <br>
+} <br>
+actor Bibliotecário as Librarian <br>
+actor Cliente as User1 <br>
+(Pegar Livro) --> Librarian : Consultar Bibliotecário <br> 
+(Menu) --> (Pegar Livro) : Procurar Estante <br> 
+User1 --> (Menu) : Observar Menu <br> 
+User1 --> Librarian : Realizar Devolução <br> 
+User1 --> Librarian : Solicitar Renovação <br>
+
+rectangle "Balcão de atendimento" { <br>
+  actor Bibliotecário as Librarian <br>
+  Librarian -- (Consultar Ficha do Cliente) <br>
+  (Consultar Ficha do Cliente) -- (Marcar na Ficha) <br>
+  (Marcar na Ficha) -- (Verificar Prazo) <br>
+  (Verificar Prazo) -- (Devolução do Livro) <br>
+  (Verificar Prazo) -- (Renovação do Livro) <br>
+} <br>
+@enduml <br>
+### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso
+
+Caso de Uso: Solicitar a alocação de um livro <br>
+Atores: Cliente <br>
+Propósito: Pegar um livro emprestado ou realizar a devolução dele. <br>
+Descrição: O Cliente chega ao balcão de atendimento e solicita a verificação de seu cadastro e a devolução, pegar emprestado ou comprar o livro. <br>
+Tipo: Primário, essencial. <br>
+Referência (as funções básicas): R1.3, R1.4, R1.6 <br>
+![sistema2](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/60f65750-8633-444a-a886-936d67f89949) <br>
+@startuml <br>
+start <br>
+:Cliente busca livro na estante; <br>
+:Observa menu de gêneros; <br>
+:Seleciona livro desejado; <br>
+if (Cliente decide pegar o livro) then (sim) <br>
+  :Cliente pega o livro; <br>
+  :Cliente vai ao balcão de atendimento; <br>
+  :Atendente marca livro na ficha do cliente; <br>
+  if (Prazo de devolução chegou?) then (sim) <br>
+    :Cliente decide devolver o livro; <br>
+    :Atendente registra a devolução do livro; <br>
+    stop <br>
+  else (não) <br> 
+    :Cliente decide renovar o livro; <br>
+    :Atendente registra a renovação do livro; <br>
+    stop <br>
+  endif <br>
+else (não) <br>
+  :Cliente decide não pegar o livro; <br>
+  stop <br>
+endif <br>
+@enduml <br>
