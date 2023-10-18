@@ -31,7 +31,7 @@ Hardware Necessário: Um computador com capacidade mínima de 8 GB de RAM, 128GB
 
 O sistema irá ter um programa de cadastro para todos os cliente, contendo um histórico de cada livro e devolução feito pelo cliente no passado, assim como no futuro.
 ## 1.3 Plataforma de operação (O equipamento do cliente/usuário do sistema)
-O SALS visa ser somente usado em usos internos da empresa, contendo informações o suficiente para funcionários conseguirem ter mais tempo sobrando para outras atividades, já que ele visa a simplificação do atendimento ao cliente. <br>
+O SALS visa ser usado em pelos clientes e pelos funcionários, contendo informações o suficiente para funcionários conseguirem ter mais tempo sobrando para outras atividades, já que ele visa a simplificação do atendimento ao cliente. <br>
 Operação em Computadores:
 Hardware: Processador Intel Core i5, 8 GB de RAM, disco rígido de 128 GB. Sistema Operacional: Windows 10, macOSX, Ubuntu Linux. Navegador Web: Google Chrome, Mozilla Firefox, Microsoft Edge, Opera. Banco de Dados: MySQL.
 ## 1.5 Perspectiva do produto
