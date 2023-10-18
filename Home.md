@@ -1,8 +1,7 @@
 <tbody style="width: 25%; border: 2px solid black;">
 <tr>
 <td>
-<img src=https://github.com/radamesp7/UnoEngenharia-I-
-2023/blob/main/BRASAO_UNO_AZUL.png align=right
+<![unochapeco](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/1c53fcd2-1779-43ae-a081-1594c194fd48)
 width="70"
 height="85" />
 </td>
@@ -15,7 +14,7 @@ height="85" />
 ## Aluno Da Universidade Comunitária da Região de Chapecó:
 **Aluno. José Henrique Tourinho de Carvalho**
 
-### Chapecó, 09 de outubro de 2023.
+### Chapecó, 18 de outubro de 2023.
 
 ***
 
