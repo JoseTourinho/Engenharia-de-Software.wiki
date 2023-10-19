@@ -7,6 +7,7 @@ height="85" />
 </td>
 </tr>
 </tbody>
+
 # UNIVERSIDADE COMUNITÁRIA REGIONAL DE CHAPECÓ - UNOCHAPECÓ
 # ESCOLA POLITÉCNICA
 
