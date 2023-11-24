@@ -130,7 +130,7 @@ Bibli -right- Reno #blue;line:blue;line.bold;text:blue<br>
 Bibli -right- Pra #blue;line:blue;line.bold;text:blue<br>
 @enduml
 
-### 2.2.2.1 Caso de Uso Expandido "Verificar disponibilidade do livro" <br>
+### 2.2.3.1 Caso de Uso Expandido "Verificar disponibilidade do livro" <br>
 
 Caso de Uso: Verificar Disponibilidade do livro <br>
 Atores: Cliente <br>
@@ -139,7 +139,129 @@ Descrição: O Cliente chega ao balcão de atendimento e solicita a verificaçã
 Tipo: Primário, essencial. <br>
 Referência (as funções básicas): R1.3, R1.4, R1.6 <br>
 
-### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido Solicitar Lanche, Item 2.2.2.1: <br>
+Sequencia Típica de Eventos: <br>
+</th>
+</thead>
+<table style="border-collapse: collapse; width: 100%; color: #000080;"> 
+<thead style="width: 25%; border: 2px solid black;">
+<th style="width: 25%; border: 2px solid black;">
+Ação do Ator
+</th>
+<th style="width: 25%; border: 2px solid black;">
+
+Resposta do Sistema
+</th>
+</thead>
+<tbody style="width: 25%; border: 2px solid black;">
+<tr>
+<td style="width: 25%; border: 2px solid black;">
+1 - Cliente leva livro ao Balcão
+</td>
+<td style="width: 25%; border: 2px solid black;">
+2 - Atendente verifica se livro está disínivel
+</td>
+</tr>
+<tr>
+<td style="width: 25%; border: 2px solid black;">
+3 - Cliente pega o livro
+</td>
+<td style="width: 25%; border: 2px solid black;">
+4 - Atendente marca na ficha do cliente 
+</td>
+</tr>
+<tr>
+
+<td colspan="2" class="bold-title">
+</tbody>
+</table>
+ <br>
+
+### 2.2.3.2 Caso de uso Expandido "Verificar Prazo" <br>
+Caso de Uso: Verificar Prazo <br>
+Atores: Cliente <br>
+Propósito: Verificar se o prazo do livro locado está chegando. <br>
+Descrição: O Cliente chega ao balcão de atendimento e solicita a verificação do prazo. <br>
+Tipo: Primário, essencial. <br>
+Referência (as funções básicas): R1.3, R1.4, R1.6 <br>
+Sequencia Típica de Eventos: <br>
+</th>
+</thead>
+<table style="border-collapse: collapse; width: 100%; color: #000080;"> 
+<thead style="width: 25%; border: 2px solid black;">
+<th style="width: 25%; border: 2px solid black;">
+Ação do Ator
+</th>
+<th style="width: 25%; border: 2px solid black;">
+
+Resposta do Sistema
+</th>
+</thead>
+<tbody style="width: 25%; border: 2px solid black;">
+<tr>
+<td style="width: 25%; border: 2px solid black;">
+1 - Cliente leva livro ao Balcão
+</td>
+<td style="width: 25%; border: 2px solid black;">
+2 - Atendente verifica se o prazo do livro
+</td>
+</tr>
+<tr>
+<td style="width: 25%; border: 2px solid black;">
+3 - Cliente devolve o livro
+</td>
+<td style="width: 25%; border: 2px solid black;">
+4 - Atendente marca na ficha do cliente 
+</td>
+</tr>
+<tr>
+ </tbody>
+</table>
+<br>
+
+###2.2.3.3 Caso de uso Expandido "Cadastrar o Cliente no Sistema" <br>
+Caso de Uso: Cadastrar o Cliente no Sistema <br>
+Atores: Bibliotecário<br>
+Propósito: Colher os dados do e cadastrar o cliente no sistema. <br>
+Descrição: O bibliotecário informa que para ter uma ficha precisa ter um cadastro, por isso é papel do bibliotecário coletar os dados e cadastrar o cliente. <br>
+Tipo: Primário, essencial. <br>
+Referência (as funções básicas): R1.3, R1.4, R1.6 <br>
+Sequencia Típica de Eventos: <br>
+
+</th>
+</thead>
+<table style="border-collapse: collapse; width: 100%; color: #000080;"> 
+<thead style="width: 25%; border: 2px solid black;">
+<th style="width: 25%; border: 2px solid black;">
+Ação do Ator
+</th>
+<th style="width: 25%; border: 2px solid black;">
+
+Resposta do Sistema
+</th>
+</thead>
+<tbody style="width: 25%; border: 2px solid black;">
+<tr>
+<td style="width: 25%; border: 2px solid black;">
+1 - bibliotecário solicita os dados do cliente
+</td>
+<td style="width: 25%; border: 2px solid black;">
+2 - Bibliotecário informa os dados ao sistema
+</td>
+</tr>
+<tr>
+<td style="width: 25%; border: 2px solid black;">
+3 - Cadastro concluido!
+</td>
+<td style="width: 25%; border: 2px solid black;">
+-  
+</td>
+</tr>
+<tr>
+ </tbody>
+</table>
+<br>
+
+### 2.2.4.1 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido: "Verificar disponibilidade do livro", Item 2.2.3.1: <br>
 ![imagem_2023-11-24_160559671](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/2cb18a75-b310-4328-9117-6b2f3d13ed1d) <br>
 @startuml<br>
 start<br>
@@ -158,5 +280,42 @@ else (não)<br>
 stop<br>
 endif<br>
 endif<br>
+@enduml<br>
+
+### 2.2.4.2 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido: "Verificar disponibilidade do livro", Item 2.2.3.2: <br>
+![imagem_2023-11-24_165115405](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/f5e783b8-26aa-48a3-b790-9fd23fbe79a0) <br>
+@startuml<br>
+start<br>
+:Cliente Chega ao balcão com o livro;<br>
+:Atendente verifica o prazo do livro;<br>
+if (Está chegando o prazo?) then (sim)<br>
+fork<br>
+  :Cliente devolve o livro;<br>
+fork again<br>
+  :Cliente renova o prazo do livro;<br>
+end fork<br>
+
+:Atendente Marca na ficha do cliente;<br>
+stop<br>
+else (não)<br>
+if (Cliente quer pegar outro Livro?) then (sim)<br>
+: Cliente volta a estante;<br>
+stop<br>
+else (não)<br>
+: cliente desiste da locação;<br>
+stop<br>
+endif<br>
+@endif<br>
+@enduml<br>
+
+### 2.2.4.3 Modelagem com o diagrama de Atividades UML do Caso de Uso expandido: "Verificar disponibilidade do livro", Item 2.2.3.3:
+![imagem_2023-11-24_170138969](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/ec34b8bb-6ad9-4f26-ab60-bc6ecc94df0e)<br>
+@startuml<br>
+start<br>
+:Bibliotecário solicita os dados para realizar o cadastro;<br>
+:Cliente fornece os dados;<br>
+:Bibliotecário informa e cadastra o cliente no sistema;<br>
+stop<br>
 @enduml
+
 
