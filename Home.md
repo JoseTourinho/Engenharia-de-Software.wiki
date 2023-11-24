@@ -132,7 +132,7 @@ Bibli -right- Pra #blue;line:blue;line.bold;text:blue<br>
 
 ### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso
 
-Caso de Uso: Solicitar a alocação de um livro <br>
+Caso de Uso: Verificar Disponibilidade do livro <br>
 Atores: Cliente <br>
 Propósito: Pegar um livro emprestado ou realizar a devolução dele. <br>
 Descrição: O Cliente chega ao balcão de atendimento e solicita a verificação de seu cadastro e a devolução, pegar emprestado ou comprar o livro. <br>
