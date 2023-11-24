@@ -82,54 +82,54 @@ Os atendentes tem acesso a criação, edição e exclusão de cadastros no siste
 ## 2.2 Requisitos funcionais <br>
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
 ![imagem_2023-11-24_155436237](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/803732bf-b3f3-4464-8945-00e570f6a748) <br>
-@startuml
-!theme cloudscape-design
-skinparam actorStyle awesome
-top to bottom direction
-!define BACKGROUND_COLOR white
-skinparam backgroundColor BACKGROUND_COLOR
+@startuml<br>
+!theme cloudscape-design<br>
+skinparam actorStyle awesome<br>
+top to bottom direction<br>
+!define BACKGROUND_COLOR white<br>
+skinparam backgroundColor BACKGROUND_COLOR<br>
 
-actor Bibliotecário as Bibli
-actor Cliente as Cli
+actor Bibliotecário as Bibli<br>
+actor Cliente as Cli<br>
 
-package "SISTEMA DE ALOCAÇÃO DE LIVROS - SALS" as Sistema #white;line:black;line.bold;text:black; {
-   usecase "Verificar Prazo" as Pra
-    usecase "Procurar Estante" as Proc
-    usecase "Observar Menu" as Obser
-    usecase "Verificar disponibilidade do livro" as Verif
-    usecase "Marcar na Ficha" as Ficha
-    usecase "Fazer a devolução"as Devo
-    usecase "Fazer a Renovação" as Reno
-    usecase "Pegar Livro" as Pegar
-    usecase "Procurar Outro Livro" as Procu
-    usecase "Desistir da alocação" as Desis
-    usecase "Cadastrar o Cliente no Sistema" as Cadas
-    Procu .. Obser #line:red;text:blue : <include>
-    Verif --> Cadas #yellow;line:yellow;line.bold;text:blue
-    Cadas .. Ficha #line:red;text:blue : <include>
-    Verif .. Procu #line:red;text:blue : <extend>
-    Proc .. Obser #line:red;text:blue : <include>
-    Obser .. Pegar #line:red;text:blue : <include>
-    Verif .. Ficha #line:red;text:blue : <include>
-    Verif .. Desis #line:red;text:blue : <extend>
-    Ficha --> Pra #yellow;line:yellow;line.bold;text:blue
-    Pra --> Devo #yellow;line:yellow;line.bold;text:blue
-    Devo --> Reno #yellow;line:yellow;line.bold;text:blue
-    Pegar .. Verif #line:red;text:blue : <include>
+package "SISTEMA DE ALOCAÇÃO DE LIVROS - SALS" as Sistema #white;line:black;line.bold;text:black; {<br>
+   usecase "Verificar Prazo" as Pra<br>
+    usecase "Procurar Estante" as Proc<br>
+    usecase "Observar Menu" as Obser<br>
+    usecase "Verificar disponibilidade do livro" as Verif<br>
+    usecase "Marcar na Ficha" as Ficha<br>
+    usecase "Fazer a devolução"as Devo<br>
+    usecase "Fazer a Renovação" as Reno<br>
+    usecase "Pegar Livro" as Pegar<br>
+    usecase "Procurar Outro Livro" as Procu<br>
+    usecase "Desistir da alocação" as Desis<br>
+    usecase "Cadastrar o Cliente no Sistema" as Cadas<br>
+    Procu .. Obser #line:red;text:blue : <include><br>
+    Verif --> Cadas #yellow;line:yellow;line.bold;text:blue<br>
+    Cadas .. Ficha #line:red;text:blue : <include><br>
+    Verif .. Procu #line:red;text:blue : <extend><br>
+    Proc .. Obser #line:red;text:blue : <include><br>
+    Obser .. Pegar #line:red;text:blue : <include><br>
+    Verif .. Ficha #line:red;text:blue : <include><br>
+    Verif .. Desis #line:red;text:blue : <extend><br>
+    Ficha --> Pra #yellow;line:yellow;line.bold;text:blue<br>
+    Pra --> Devo #yellow;line:yellow;line.bold;text:blue<br>
+    Devo --> Reno #yellow;line:yellow;line.bold;text:blue<br>
+    Pegar .. Verif #line:red;text:blue : <include><br>
+}<br>
 
-}
-
-Cli -left- Proc #blue;line:blue;line.bold;text:blue
-Cli -- Obser #blue;line:blue;line.bold;text:blue
-Cli -- Verif #blue;line:blue;line.bold;text:blue
-Cli -- Ficha #blue;line:blue;line.bold;text:blue
-Bibli -right- Cadas #blue;line:blue;line.bold;text:blue
-Bibli -right- Ficha #blue;line:blue;line.bold;text:blue
-Bibli -right- Verif #blue;line:blue;line.bold;text:blue
-Bibli -right- Devo #blue;line:blue;line.bold;text:blue
-Bibli -right- Reno #blue;line:blue;line.bold;text:blue
-Bibli -right- Pra #blue;line:blue;line.bold;text:blue
+Cli -left- Proc #blue;line:blue;line.bold;text:blue<br>
+Cli -- Obser #blue;line:blue;line.bold;text:blue<br>
+Cli -- Verif #blue;line:blue;line.bold;text:blue<br>
+Cli -- Ficha #blue;line:blue;line.bold;text:blue<br>
+Bibli -right- Cadas #blue;line:blue;line.bold;text:blue<br>
+Bibli -right- Ficha #blue;line:blue;line.bold;text:blue<br>
+Bibli -right- Verif #blue;line:blue;line.bold;text:blue<br>
+Bibli -right- Devo #blue;line:blue;line.bold;text:blue<br>
+Bibli -right- Reno #blue;line:blue;line.bold;text:blue<br>
+Bibli -right- Pra #blue;line:blue;line.bold;text:blue<br>
 @enduml
+
 ### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso
 
 Caso de Uso: Solicitar a alocação de um livro <br>
