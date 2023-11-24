@@ -130,12 +130,12 @@ Bibli -right- Reno #blue;line:blue;line.bold;text:blue<br>
 Bibli -right- Pra #blue;line:blue;line.bold;text:blue<br>
 @enduml
 
-### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso
+### 2.2.2.2 Caso de Uso Expandido "Verificar disponibilidade do livro" <br>
 
 Caso de Uso: Verificar Disponibilidade do livro <br>
 Atores: Cliente <br>
-Propósito: Pegar um livro emprestado ou realizar a devolução dele. <br>
-Descrição: O Cliente chega ao balcão de atendimento e solicita a verificação de seu cadastro e a devolução, pegar emprestado ou comprar o livro. <br>
+Propósito: Verificar se o livro escolhido está disponível para a alocação. <br>
+Descrição: O Cliente chega ao balcão de atendimento e solicita a verificação do livro. <br>
 Tipo: Primário, essencial. <br>
 Referência (as funções básicas): R1.3, R1.4, R1.6 <br>
 ![imagem_2023-11-24_160559671](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/2cb18a75-b310-4328-9117-6b2f3d13ed1d) <br>
