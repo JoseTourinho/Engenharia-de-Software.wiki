@@ -218,7 +218,7 @@ Resposta do Sistema
 </table>
 <br>
 
-###2.2.3.3 Caso de uso Expandido "Cadastrar o Cliente no Sistema" <br>
+### 2.2.3.3 Caso de uso Expandido "Cadastrar o Cliente no Sistema" <br>
 Caso de Uso: Cadastrar o Cliente no Sistema <br>
 Atores: Bibliotecário<br>
 Propósito: Colher os dados do e cadastrar o cliente no sistema. <br>
