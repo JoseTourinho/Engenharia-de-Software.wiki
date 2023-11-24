@@ -138,27 +138,23 @@ Propósito: Pegar um livro emprestado ou realizar a devolução dele. <br>
 Descrição: O Cliente chega ao balcão de atendimento e solicita a verificação de seu cadastro e a devolução, pegar emprestado ou comprar o livro. <br>
 Tipo: Primário, essencial. <br>
 Referência (as funções básicas): R1.3, R1.4, R1.6 <br>
-![sistema2](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/60f65750-8633-444a-a886-936d67f89949) <br>
-@startuml <br>
-start <br>
-:Cliente busca livro na estante; <br>
-:Observa menu de gêneros; <br>
-:Seleciona livro desejado; <br>
-if (Cliente decide pegar o livro) then (sim) <br>
-  :Cliente pega o livro; <br>
-  :Cliente vai ao balcão de atendimento; <br>
-  :Atendente marca livro na ficha do cliente; <br>
-  if (Prazo de devolução chegou?) then (sim) <br>
-    :Cliente decide devolver o livro; <br>
-    :Atendente registra a devolução do livro; <br>
-    stop <br>
-  else (não) <br> 
-    :Cliente decide renovar o livro; <br>
-    :Atendente registra a renovação do livro; <br>
-    stop <br>
-  endif <br>
-else (não) <br>
-  :Cliente decide não pegar o livro; <br>
-  stop <br>
-endif <br>
-@enduml <br>
+![imagem_2023-11-24_160559671](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/2cb18a75-b310-4328-9117-6b2f3d13ed1d) <br>
+@startuml<br>
+start<br>
+:Cliente leva o livro ao balcão;<br>
+:Atendente verifica se o livro está dísponivel;<br>
+if (Livro está disponivel?) then (sim)<br>
+:Cliente pega o livro;<br>
+:Atendente Marca na ficha do cliente;<br>
+stop<br>
+else (não)<br>
+if (Cliente quer pegar outro Livro?) then (sim)<br>
+: Cliente volta a estante;<br>
+stop<br>
+else (não)<br>
+: cliente desiste da locação;<br>
+stop<br>
+endif<br>
+endif<br>
+@enduml
+
