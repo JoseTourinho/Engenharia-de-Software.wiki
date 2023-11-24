@@ -114,52 +114,27 @@ Propósito: Pegar um livro emprestado ou realizar a devolução dele. <br>
 Descrição: O Cliente chega ao balcão de atendimento e solicita a verificação de seu cadastro e a devolução, pegar emprestado ou comprar o livro. <br>
 Tipo: Primário, essencial. <br>
 Referência (as funções básicas): R1.3, R1.4, R1.6 <br>
-![imagem_2023-11-24_155204519](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/a7d2cef7-ac75-4928-988b-a4ab7b2188a7)<br>
-@startuml<br>
-!theme cloudscape-design<br>
-skinparam actorStyle awesome<br>
-top to bottom direction<br>
-!define BACKGROUND_COLOR white<br>
-skinparam backgroundColor BACKGROUND_COLOR<br>
-
-actor Bibliotecário as Bibli<br>
-actor Cliente as Cli<br>
-
-package "SISTEMA DE ALOCAÇÃO DE LIVROS - SALS" as Sistema #white;line:black;line.bold;text:black; {<br>
-   usecase "Verificar Prazo" as Pra<br>
-    usecase "Procurar Estante" as Proc<br>
-    usecase "Observar Menu" as Obser<br>
-    usecase "Verificar disponibilidade do livro" as Verif<br>
-    usecase "Marcar na Ficha" as Ficha<br>
-    usecase "Fazer a devolução"as Devo<br>
-    usecase "Fazer a Renovação" as Reno<br>
-    usecase "Pegar Livro" as Pegar<br>
-    usecase "Procurar Outro Livro" as Procu<br>
-    usecase "Desistir da alocação" as Desis<br>
-    usecase "Cadastrar o Cliente no Sistema" as Cadas<br>
-    Procu .. Obser #line:red;text:blue : <include><br>
-    Verif --> Cadas #yellow;line:yellow;line.bold;text:blue<br>
-    Cadas .. Ficha #line:red;text:blue : <include><br>
-    Verif .. Procu #line:red;text:blue : <extend><br>
-    Proc .. Obser #line:red;text:blue : <include><br>
-    Obser .. Pegar #line:red;text:blue : <include><br>
-    Verif .. Ficha #line:red;text:blue : <include><br>
-    Verif .. Desis #line:red;text:blue : <extend><br>
-    Ficha --> Pra #yellow;line:yellow;line.bold;text:blue<br>
-    Pra --> Devo #yellow;line:yellow;line.bold;text:blue<br>
-    Devo --> Reno #yellow;line:yellow;line.bold;text:blue<br>
-    Pegar .. Verif #line:red;text:blue : <include><br>
-}<br>
-
-Cli -left- Proc #blue;line:blue;line.bold;text:blue<br>
-Cli -- Obser #blue;line:blue;line.bold;text:blue<br>
-Cli -- Verif #blue;line:blue;line.bold;text:blue<br>
-Cli -- Ficha #blue;line:blue;line.bold;text:blue<br>
-Bibli -right- Cadas #blue;line:blue;line.bold;text:blue<br>
-Bibli -right- Ficha #blue;line:blue;line.bold;text:blue<br>
-Bibli -right- Verif #blue;line:blue;line.bold;text:blue<br>
-Bibli -right- Devo #blue;line:blue;line.bold;text:blue<br>
-Bibli -right- Reno #blue;line:blue;line.bold;text:blue<br>
-Bibli -right- Pra #blue;line:blue;line.bold;text:blue<br>
-@enduml
-
+![sistema2](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/60f65750-8633-444a-a886-936d67f89949) <br>
+@startuml <br>
+start <br>
+:Cliente busca livro na estante; <br>
+:Observa menu de gêneros; <br>
+:Seleciona livro desejado; <br>
+if (Cliente decide pegar o livro) then (sim) <br>
+  :Cliente pega o livro; <br>
+  :Cliente vai ao balcão de atendimento; <br>
+  :Atendente marca livro na ficha do cliente; <br>
+  if (Prazo de devolução chegou?) then (sim) <br>
+    :Cliente decide devolver o livro; <br>
+    :Atendente registra a devolução do livro; <br>
+    stop <br>
+  else (não) <br> 
+    :Cliente decide renovar o livro; <br>
+    :Atendente registra a renovação do livro; <br>
+    stop <br>
+  endif <br>
+else (não) <br>
+  :Cliente decide não pegar o livro; <br>
+  stop <br>
+endif <br>
+@enduml <br>
