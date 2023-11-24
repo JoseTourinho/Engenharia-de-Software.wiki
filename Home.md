@@ -81,31 +81,55 @@ Os atendentes tem acesso a criação, edição e exclusão de cadastros no siste
 
 ## 2.2 Requisitos funcionais <br>
 ### 2.2.1 Diagramas de casos de uso (Modelo UML de Casos de Uso)
-![sistema](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/49eebf9f-4af0-47dd-96bd-54dc2489e333) <br>
-@startuml <br>
-title Sistema de Biblioteca <br> 
-top to bottom direction <br>
-skinparam { <br>
-  style strictuml <br>
-  packageStyle rect <br>
-} <br>
-actor Bibliotecário as Librarian <br>
-actor Cliente as User1 <br>
-(Pegar Livro) --> Librarian : Consultar Bibliotecário <br> 
-(Menu) --> (Pegar Livro) : Procurar Estante <br> 
-User1 --> (Menu) : Observar Menu <br> 
-User1 --> Librarian : Realizar Devolução <br> 
-User1 --> Librarian : Solicitar Renovação <br>
+![imagem_2023-11-24_155436237](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/803732bf-b3f3-4464-8945-00e570f6a748) <br>
+@startuml
+!theme cloudscape-design
+skinparam actorStyle awesome
+top to bottom direction
+!define BACKGROUND_COLOR white
+skinparam backgroundColor BACKGROUND_COLOR
 
-rectangle "Balcão de atendimento" { <br>
-  actor Bibliotecário as Librarian <br>
-  Librarian -- (Consultar Ficha do Cliente) <br>
-  (Consultar Ficha do Cliente) -- (Marcar na Ficha) <br>
-  (Marcar na Ficha) -- (Verificar Prazo) <br>
-  (Verificar Prazo) -- (Devolução do Livro) <br>
-  (Verificar Prazo) -- (Renovação do Livro) <br>
-} <br>
-@enduml <br>
+actor Bibliotecário as Bibli
+actor Cliente as Cli
+
+package "SISTEMA DE ALOCAÇÃO DE LIVROS - SALS" as Sistema #white;line:black;line.bold;text:black; {
+   usecase "Verificar Prazo" as Pra
+    usecase "Procurar Estante" as Proc
+    usecase "Observar Menu" as Obser
+    usecase "Verificar disponibilidade do livro" as Verif
+    usecase "Marcar na Ficha" as Ficha
+    usecase "Fazer a devolução"as Devo
+    usecase "Fazer a Renovação" as Reno
+    usecase "Pegar Livro" as Pegar
+    usecase "Procurar Outro Livro" as Procu
+    usecase "Desistir da alocação" as Desis
+    usecase "Cadastrar o Cliente no Sistema" as Cadas
+    Procu .. Obser #line:red;text:blue : <include>
+    Verif --> Cadas #yellow;line:yellow;line.bold;text:blue
+    Cadas .. Ficha #line:red;text:blue : <include>
+    Verif .. Procu #line:red;text:blue : <extend>
+    Proc .. Obser #line:red;text:blue : <include>
+    Obser .. Pegar #line:red;text:blue : <include>
+    Verif .. Ficha #line:red;text:blue : <include>
+    Verif .. Desis #line:red;text:blue : <extend>
+    Ficha --> Pra #yellow;line:yellow;line.bold;text:blue
+    Pra --> Devo #yellow;line:yellow;line.bold;text:blue
+    Devo --> Reno #yellow;line:yellow;line.bold;text:blue
+    Pegar .. Verif #line:red;text:blue : <include>
+
+}
+
+Cli -left- Proc #blue;line:blue;line.bold;text:blue
+Cli -- Obser #blue;line:blue;line.bold;text:blue
+Cli -- Verif #blue;line:blue;line.bold;text:blue
+Cli -- Ficha #blue;line:blue;line.bold;text:blue
+Bibli -right- Cadas #blue;line:blue;line.bold;text:blue
+Bibli -right- Ficha #blue;line:blue;line.bold;text:blue
+Bibli -right- Verif #blue;line:blue;line.bold;text:blue
+Bibli -right- Devo #blue;line:blue;line.bold;text:blue
+Bibli -right- Reno #blue;line:blue;line.bold;text:blue
+Bibli -right- Pra #blue;line:blue;line.bold;text:blue
+@enduml
 ### 2.2.2.2 Modelagem com o diagrama de Atividades UML do Caso de Uso
 
 Caso de Uso: Solicitar a alocação de um livro <br>
