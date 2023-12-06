@@ -316,6 +316,13 @@ start<br>
 :Cliente fornece os dados;<br>
 :Bibliotecário informa e cadastra o cliente no sistema;<br>
 stop<br>
+
+## 2.4 Objetos/Classes
+
+### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes,Associações, nomes das associações, Multiplicidades e Atributos)
+
+![Captura de tela 2023-12-06 224023](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/358011eb-2dc1-408a-bfab-4ea0405dfa46)
+
 @enduml
 
 
