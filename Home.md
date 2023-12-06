@@ -321,7 +321,7 @@ stop<br>
 
 ### 2.4.1 Modelo Conceitual/Classes de Análise/Modelo de Domínio (Classes,Associações, nomes das associações, Multiplicidades e Atributos)
 
-![Captura de tela 2023-12-06 224023](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/4312e5ec-40f7-473d-8555-4ffa17c21d43)
+![Captura de tela 2023-12-06 204013](https://github.com/JoseTourinho/Engenharia-de-Software/assets/147114221/d874880a-d34d-4e56-b0dc-6ff3d63cbb37)
 @enduml
 
 
